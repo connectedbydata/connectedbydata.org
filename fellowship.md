@@ -3,7 +3,7 @@ layout: fellowship
 title: Fellowship
 permalink: /fellowship
 ---
-Would you like to be a **CONNECTED** BY **DATA** Fellow?
+With [**CONNECTED** BY **DATA** wrapping up in March 2027](/blog/2026/03/30/winding-up), we are no longer taking on new fellows.
 
 Our Fellows work in and around collective and participatory data governance. Fellowship work can take many shapes and forms. We want to support people working on:
 
@@ -21,20 +21,3 @@ We expect Fellows to work with us for six to nine months. While we are seeking f
 * brokered connections with the wider **CONNECTED** BY **DATA** network
 * increased amplification and visibility of your work
 * potential for subcontracted work and joint bids
-
-We are just starting up this programme and are running it in a lightweight, exploratory mode. There is no formal selection process as yet. If you are interested in becoming a **CONNECTED** BY **DATA** Fellow, please send your CV and a one-page description of your work to [jeni@connectedbydata.org](mailto:jeni@connectedbydata.org). The description should cover:
-
-* background and context for your work
-* the specific problem or research question you are tackling
-* how you are tackling it
-* what you expect the outputs and outcomes of your work to look like
-* how long you want your fellowship to run for and how being a **CONNECTED** BY **DATA** Fellow will help you be successful
-
-Applications are currently selected by the **CONNECTED** BY **DATA** team on an ongoing basis, based on:
-
-* **alignment** with the **CONNECTED** BY **DATA** vision and mission
-* **impact** of the proposed work
-* **commitment** of the fellow to the work
-* **feasibility** of the proposed work plan
-* **diversity** of the fellowship, in demographics, geographies, experience and interests
-
